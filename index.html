@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MasterChief</title>
+    <link rel="icon" href="MasterChief.png" type="image/png" sizes="32x32">
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+    body{
+    font-family: "Poppins";
+    min-height: 100vh;
+    background-size: auto;
+    background-position: center;
+    background-image: linear-gradient(to bottom, rgb(16, 2, 76), rgba(49, 0, 172, 0.812));
+    color: rgba(255, 255, 255, 0.779);
+}
+
+li, a, button{
+    font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+}
+
+header{
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    height: 70px;
+    align-items: center;
+    padding: 20px 15px;
+    background-color: rgba(74, 2, 189, 0.841) ;
+}
+
+.logotipo{
+    color: #fff;
+    font-size: 35px;
+    font-weight: bold;
+    margin-right: auto;
+}
+
+.nav-links{
+    list-style: none;
+}
+
+.nav-links li{
+    display: inline-block;
+    padding: 0px 20px;
+}
+
+.nav-links li:hover{
+    color:rgb(180, 113, 12);
+}
+
+button{
+    padding: 10px 20px;
+    background: rgb(196, 21, 21);
+    border: none;
+    border-radius: 60px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(136, 4, 4);
+}
+
+@media( max-width: 800px){
+    li, a, button{
+        font-size: 12px;
+    }
+    .logotipo{
+        font-size: 18px;
+    }
+}
+ 
+section{
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                padding: 4%;
+            }
+            .secao1{
+               /* background-image: url("Background.jpg");
+                background-size: cover;
+                background-position: center;*/
+                height: 100vh;
+                justify-content: center;
+                align-items: center;
+
+                details{
+
+                    summary{
+                        text-align: center;
+                        margin-top: 5px;
+                        font-size: 40px;
+                        font-weight: 500;
+                    }
+
+                    p{
+                        margin-top: 10px;
+                        font-size: 18px;
+                    }
+                }
+                h2{
+                    font-size:13vw;
+                }
+            }
+            .botoes{
+                margin-top: 28px;
+                display: flex;
+                justify-content: center;
+            }
+            .b1{
+                background-color: rgba(114, 23, 198, 0.501);
+                padding: 6px;
+                width: 70%;
+            }
+            .secao2{
+                align-items: center;
+
+                .video{
+                    display: flex;
+                    justify-content: center;
+                    margin-top: 20px;
+                }
+                h2{
+                    font-size:5vw;
+                }
+            }
+
+            .secao3{
+                align-items: center;
+
+                h2{
+                    margin-bottom: 20px;
+                    font-size: 5vw;
+                }
+
+                .table{
+                    margin-top: 20px;
+                    display: flex;
+                    text-align: center;
+                    align-items: center;
+                    align-self: center;
+                    justify-self: center;
+
+                    th{
+                        font-size: 25px;
+                        padding: 10px;
+                        background-color: rgba(95, 6, 6, 0.67);
+                    }
+                    
+                    td{
+                        padding: 10px;
+                    }
+                }
+
+            }
+            .secao4{
+                align-items: center;
+                
+                h2{
+                    font-size:5vw;
+                }
+            }
+            .divCards{
+                display: flex;
+                flex-wrap: wrap;
+                margin-top: 20px;
+                gap: 1%;
+            }
+            .cards{
+                width: 32%;
+                background-color: rgba(255, 255, 255, 0.118);
+                border-radius: 40px;
+                padding: 40px 20px;
+
+                h3{
+                    font-size: 24px;
+                    font-weight: 500;
+                    margin: 20px 0px 4px;
+                }
+            }
+            
+    </style>
+</head>
+<body>
+    <body>
+        <!--Menu Principal-->
+        <header>
+            <span class="logotipo"> MasterChief</span>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="#trailer">Trailer</a></li>
+                        <li><a href="#comunidade" target="_blank">Comunidade</a></li>
+                        <li><a href="#curiosidades">Curiosidades</a></li>
+                        <li><a href="http://"></a></li>
+                    </ul>
+                </nav>
+                <a href="Login.html"><button>Login</button></a>
+        </header>
+        <!-- Contéudo -->
+          
+        <!-- Seção 1 -->
+    <section class="secao1">
+        <h2>Subnautica</h2>
+        <div class="Principal">
+            <details>
+                <summary>O que é Subnautica?</summary>
+                <p>Subnautica é um jogo de ação e aventura de sobrevivência em mundo aberto, desenvolvido pela <i>Unknown
+                Worlds Entertainment</i></p>
+            </details>
+            <div class="botoes">
+                <button class="b1"><a href="https://store.steampowered.com/app/264710/Subnautica/" target="_blank">Comprar jogo na STEAM</a></button>
+            </div>
+        </div>
+    </section>
+
+        <!-- Seção 2 -->
+    <section class="secao2">
+        <h2 id="trailer">Trailer de Lançamento</h2>
+        <div class="video">
+           <video muted controls loop width="80%" height="30%" preload="metadata" ><source src="Subnautica Console Launch Trailer.mp4" type="video/mp4"></video>
+        </div>
+        
+    </section>
+
+        <!--Seção 3 -->
+
+        <section class="secao3">
+            <h2 id="curiosidades">🔍Curiosidades🔎</h2>
+            <ol>
+                <li>
+                    <h3>Monstros mais perigosos de Subnautica</h3>
+                    <br>
+                    <p>Os maiores perigos de Subnautica são as criaturas da classe <b><i>Leviathan</i></b>, que dominam as zonas mais profundas e abertas do planeta 4546B. Abaixo estão os predadores mais perigosos do jogo.</p>
+                    <div class="table">
+                        <table>
+                            <th colspan="4">☢️Maiores perigos☢️</th>
+                            <tr style="background-color: #99582a;">
+                                <td>Criatura</td>
+                                <td>Biomas Principais</td>
+                                <td>Ameaça</td>
+                                <td>Nível de perigo</td>
+                            </tr>
+                            <tr style="background-color: #b7b7a4 ;">
+                                <td>Reaper Leviathan</td>
+                                <td>Crash Zone, Dunes, Mountains</td>
+                                <td>Agarra e destroça o Seamoth; engole o jogador.</td>
+                                <td>Crítico</td>
+                            </tr>
+                            <tr style="background-color: #b7b7a4;">
+                                <td>Ghost Leviathan</td>
+                                <td>Lost River, Grand Reef, Crater Edge</td>
+                                <td>Ataques de investida em alta velocidade; persegue veículos.</td>
+                                <td>Alto</td>
+                            </tr>
+                            <tr style="background-color: #b7b7a4;">
+                                <td>Sea Dragon Leviathan</td>
+                                <td>Inactive Lava Zone, Lava Lakes</td>
+                                <td>Solta bolas de fogo; morde e engole o Prawn Suit.</td>
+                                <td>Alto</td>
+                            </tr>
+                            <tr style="background-color: #b7b7a4 ;">
+                                <td>Crabsquid</td>
+                                <td>Deep Grand Reef, Blood Kelp Zone</td>
+                                <td>Pulso eletromagnético (EMP) que desliga seus veículos.</td>
+                                <td>Médio-Alto</td>
+                            </tr>
+                            <tr style="background-color: #b7b7a4;">
+                                <td>Warper</td>
+                                <td>Vários biomas profundos</td>
+                                <td>Teleporta o jogador para fora dos veículos de segurança.</td>
+                                <td>Alto</td>
+                            </tr>
+
+
+                        </table>
+
+                    </li>
+                    <br><br>
+                    <li>
+                        <h3>Forte inspirações na realidade</h3>
+                        <br>
+                        <p>O mapa de Subnautica é fortemente inspirado por ecossistemas marinhos e fenômenos geológicos da vida real. Embora o planeta 4546B seja alienígena, a equipe de desenvolvimento (composta por mergulhadores entusiastas) baseou a geografia e a biologia do jogo em nosso próprio planeta.</p>
+                        <br>
+                        <ul>
+                            <li>
+                                <h4>Kelp Forest (Florestas de Algas da Califórnia)</h4>
+                                <br>
+                                <p>Este é um dos biomas mais icônicos do jogo, caracterizado por longas algas verdes e trepadeiras luminosas. É uma cópia quase exata das Florestas de Kelp gigantes encontradas na costa da Califórnia, nos Estados Unidos. Assim como no jogo, essas florestas reais são berçários de vida marinha densa e limitam muito a visibilidade de quem mergulha entre elas.</p>
+                                <br>
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6512700.83008728!2d-124.59047976292827!3d37.15199324605411!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fb9fe5f285e3d%3A0x8b5109a227086f55!2sCalif%C3%B3rnia%2C%20EUA!5e0!3m2!1spt-BR!2sbr!4v1780706045730!5m2!1spt-BR!2sbr" width="1200" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"style="align-self:center"></iframe>
+                            </li>
+                            <br>
+                            <li>
+                                <h4> Lost River (Os Rios Subterrâneos do México)</h4>
+                                <br>
+                                <p>O Lost River é uma enorme rede de cavernas inundadas que possui uma névoa verde tóxica correndo pelo chão, simulando um "rio debaixo d'água". Na vida real esse fenômeno existe e é conhecido como haloclina ou quimioclina. O maior exemplo ocorre no Cenote Angelita, no México. Trata-se de uma caverna onde a água doce encontra a água salgada. No meio delas, forma-se uma camada densa de gás sulfídrico que cria a ilusão perfeita de um rio submerso cercado por árvores e galhos decaídos.</p>
+                                <br>
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30290506.95789384!2d-124.20509423262068!3d22.065975362844004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x84043a3b88685353%3A0xed64b4be6b099811!2zTcOpeGljbw!5e0!3m2!1spt-BR!2sbr!4v1780706105761!5m2!1spt-BR!2sbr" width="1200" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </li>
+                            <br>
+                            <li>
+                                <h4>Safe Shallows (Recifes de Corais Tropicais)</h4>
+                                <br>
+                                <p>A área inicial do jogo, cheia de luz solar, águas rasas, cavernas abertas e recifes coloridos. Foi inspirada nos recifes de corais rasos da Grande Barreira de Corais da Austrália e do Sudeste Asiático. A escolha de cores vibrantes e fauna pacífica replica a experiência de praticar snorkeling em águas tropicais.</p>
+                                <br>
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7828275.511366174!2d148.09494420000001!3d-16.6568477!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6bdf1446822c713b%3A0x192a574136833cda!2sGrande%20Barreira%20de%20Coral%2C%20Austr%C3%A1lia!5e0!3m2!1spt-BR!2sbr!4v1780706249168!5m2!1spt-BR!2sbr" width="1200" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </li>
+                        </ul>
+                    </li>
+
+
+                </ol>
+            </div>
+        </section>
+
+        <!-- Seção 4 -->
+    <section class="secao4">
+        <h2 id="comunidade">Comunidades</h2>
+        <div class="divCards">
+            <div class="cards">
+                <img src="Reddit.png" alt="Reddit">
+                <h3>Reddit</h3>
+                <p align="justify">O subreddit r/subnautica é o hub central da comunidade em inglês, com mais de <mark>800.000 membros.</mark>É o
+                    local mais ativo para discussões sobre teorias da história, identificação de biomas, dicas de
+                    sobrevivência e notícias oficiais. Lá, os desenvolvedores da Unknown Worlds Entertainment
+                    frequentemente interagem com os fãs.</p>
+            </div>
+            <div class="cards">
+                <img src="Wiki.png" alt="Wiki">
+                <h3>Wikis e Fandom</h3>
+                <p align="justify">Para informações técnicas detalhadas, a comunidade mantém wikis colaborativas robustas. A Subnautica
+                    Wiki (anteriormente Fandom) é a fonte primária para dados sobre fauna, flora, biomas e crafting,
+                    atualizada constantemente pelos jogadores com descobertas de Subnautica 2.</p>
+            </div>
+            <div class="cards">
+                <img src="RedesSociais.png" alt="Social Media">
+                <h3>Redes Sociais</h3>
+                <p align="justify">Servidores no Discord oferecem interação em tempo real, com canais dedicados a multiplayer (para mods
+                    que permitem coop), showcase de bases e suporte técnico. Além disso, as contas oficiais no Twitter/X
+                    e Instagram agregam a comunidade para anúncios de atualizações e eventos, enquanto o YouTube hospeda
+                    uma vasta comunidade de criadores de conteúdo que produzem guias, histórias resumidas e análises de
+                    gameplay.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
